@@ -1,0 +1,31 @@
+.container{
+    background-color: rgb(4, 0, 7);
+    height: 500px;
+
+}
+.main{
+    display: flex;
+    justify-content: space-between;
+    color: rgb(244, 243, 245);
+}
+a{
+    text-decoration:none;
+    margin: 4px;
+    color: aliceblue;
+}
+.main2{
+    color: aliceblue;
+}
+span{
+    color: red;
+}
+.main3{
+    border: 10px;
+    padding: 5px;
+    text-decoration: none;
+}
+.image img{
+    max-width: 1000px;
+    height: 1500px;
+    border-radius: 10px;
+} 

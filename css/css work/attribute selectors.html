@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            padding: 0px;
+            margin: 0px;
+            list-style-type: none;
+        }
+        ul.list li[display]{
+            background-color: red;
+            padding: 5px;
+            color: aliceblue;
+        }
+        ul.list li[class~="alignated"]{
+            background-color: blueviolet;
+            color: bisque;
+            padding: 5px;
+        }
+        ul.list li[mrnid="100px"]{
+            background-color: chartreuse;
+            color: rgb(1, 36, 36);
+            padding: 5px;
+        }
+        ul.list li[class^="box-"]{
+            background-color: aliceblue;
+            color: aliceblue;
+            padding: 5px;
+        }
+        ul.list li[name*="simple"]{
+            border-bottom: 2px black solid;
+        }
+    </style>
+</head>
+<body>
+    <ul class="list">
+        <li class ="aligndata">one</li>
+        <li class="box-mood1">two</li>
+        <li class="box-mood2">three</li>
+        <li class="datasimplediv">five</li>
+        <li class="aligndata end">four</li>
+        <li mrnid="100">six</li>
+        <li mrnid="200">seven</li>
+
+    </ul>
+    
+</body>
+</html>

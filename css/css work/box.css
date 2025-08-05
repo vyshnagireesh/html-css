@@ -1,0 +1,21 @@
+div{
+    background-color: rgb(24, 6, 15);
+    height:250px;
+    width: 200px;
+    margin-left: 570px;
+    margin-top: 200px;
+    padding-left: 40px;
+    padding-top: 400px;
+    padding: 50px;
+    border:10px red dotted;
+    border-radius:360px ;
+}
+h1{
+    color: olive;
+}
+body{
+    background-color: rgb(245, 241, 241);
+}
+p{
+    color: rgb(215, 230, 230);
+}

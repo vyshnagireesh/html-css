@@ -1,0 +1,16 @@
+body {
+  font-family: 'segoe UI', sans-serif;
+  background-color: #f85abc;
+  padding: 12px;
+  color: #050101;
+}
+h2 {
+  color: #1ef17d;
+}
+button {
+  background-color: #1ef17d;
+  color: #f5e1e1;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+}

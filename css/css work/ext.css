@@ -1,0 +1,16 @@
+h1{
+    color: beige;
+    font-family: "Playfair Display", serif;
+}
+p{
+    color: rgb(250, 221, 221);
+}
+body{
+    background-color: rgb(61, 39, 6);
+}
+span{
+    color: aquamarine;
+}
+div{
+    color: rgb(31, 65, 65);
+}
